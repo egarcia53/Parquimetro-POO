@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400&display=swap');
+
+/*Reset CSS e Geral*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Poppins', sans-serif; 
+}
+
+/* Definição de Variáveis CSS */
+:root {
+    /* Cores de Fundo */
+    --cor-fundo-pagina: #f4f4f9;
+    --cor-fundo-container: #fff;
+    --cor-sombra: rgba(0, 0, 0, 0.1);
+
+    /* Cores de Texto e Componentes */
+    --cor-texto-principal: #333;
+    --cor-borda-input: #ccc;
+    --cor-borda-resultado: #ddd;
+
+    /* Cores de Ação (Botão) */
+    --cor-primaria: #007bff; /* Azul base do botão */
+    --cor-primaria-hover: #0056b3; /* Azul escuro no hover */
+
+    /* Cores de Status */
+    --cor-status-erro: red;
+    --cor-status-sucesso: green;
+}
+
+
+/* CSS Básico para projeto */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--cor-fundo-pagina);
+}
+
+.container {
+    background-color: var(--cor-fundo-container);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px var(--cor-sombra);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 7px 7px 13px 0 rgba(50, 50, 50, 0.22);
+}
+
+h1 {
+    color: var(--cor-texto-principal);
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+label {
+    text-align: left;
+    font-weight: bold;
+}
+
+input[type="number"] {
+    padding: 10px;
+    border: 1px solid var(--cor-borda-input);
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: var(--cor-primaria-hover);
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid var(--cor-borda-resultado);
+    border-radius: 4px;
+    text-align: left;
+}
+
+.erro {
+    color: var(--cor-status-erro);
+    font-weight: bold;
+}
+
+.sucesso {
+    color: var(--cor-status-sucesso);
+}
+
+.image {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    max-width: 70px;
+    opacity: 0.8;
+}
